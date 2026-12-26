@@ -2,6 +2,8 @@
   <img src="docs/assets/banner.svg" width="100%" alt="GraphRAG Agent">
 </h1>
 
+<p align="center"><strong>简体中文</strong> · <a href="README_en.md">English</a></p>
+
 <p align="center">
   <strong>向 PDF 提问，沿图谱核对原文。</strong><br>
   在对话旁查看实体和关系，点开来源，核对答案里的数字和单位。
